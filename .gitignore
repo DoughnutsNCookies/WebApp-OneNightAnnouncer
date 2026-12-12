@@ -1,0 +1,17 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Secrets - never commit
+.env
+.env.*
+
+# Build / tooling artefacts
+*.zip
+node_modules/
+.wrangler/
+# Kokoro venv (make_voice.py)
+.venv/
